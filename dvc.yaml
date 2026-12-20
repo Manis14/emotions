@@ -37,4 +37,4 @@ stages:
     - models/xgb_model.pkl
     - src/models/model_evaluation.py
     outs:
-    - metrics.json
+    - reports/metrics.json

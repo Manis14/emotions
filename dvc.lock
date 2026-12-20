@@ -72,3 +72,19 @@ stages:
       hash: md5
       md5: 3989aeeacce9e02376314c1bdc09cfb9
       size: 185192
+  model_evaluation:
+    cmd: python src/models/model_evaluation.py
+    deps:
+    - path: models/xgb_model.pkl
+      hash: md5
+      md5: 3989aeeacce9e02376314c1bdc09cfb9
+      size: 185192
+    - path: src/models/model_evaluation.py
+      hash: md5
+      md5: a10cf6f0bb088953686ea9c9c146df46
+      size: 3136
+    outs:
+    - path: reports/metrics.json
+      hash: md5
+      md5: 15a04d94e2019addbc85f296f04dc43b
+      size: 145

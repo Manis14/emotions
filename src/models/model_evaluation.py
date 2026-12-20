@@ -93,7 +93,7 @@ def main():
     X_test, y_test = load_test_data(os.path.join("data","feature_engineered","test_data_bow.csv"))
     
     performance_metrics = perform_evaluation(clf, X_test, y_test)
-    save_metrics(performance_metrics, os.path.join("models","metrics.json"))
+    save_metrics(performance_metrics, os.path.join("reports","metrics.json"))
 
 
 
